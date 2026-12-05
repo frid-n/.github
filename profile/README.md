@@ -19,7 +19,3 @@ Agents get only what you grant. Nothing is allowed until it is explicitly in sco
 No data leaves your machine unless you allow it.
 
 <p align="center">Coming soon</p>
-
-## About this repo
-
-The coming-soon page is static HTML, CSS, and a little JavaScript. There is no build step. Open `index.html` to view it locally.
