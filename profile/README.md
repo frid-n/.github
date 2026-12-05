@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo-motion.gif" alt="friðən.ai" width="800">
+  <img src="assets/logo-motion.gif" alt="friðən.ai" width="480">
 </p>
 
 <h1 align="center">friðən.ai</h1>
